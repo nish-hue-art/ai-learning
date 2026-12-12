@@ -534,4 +534,462 @@ LangGraph teaches:
 
 ```text
 How to make that connected LLM think and act through a workflow.
+
+---
+
+# Development Environment Setup
+
+## Current Setup
+
+```text
+Windows 11
+ ↓
+WSL Ubuntu
+ ↓
+VS Code
+ ↓
+GitHub Copilot
+ ↓
+Ollama
+ ↓
+Local LLMs
+```
+
+This setup is sufficient for learning:
+
+- Local LLMs
+- LangChain
+- RAG
+- ChromaDB
+- LangGraph
+- Agentic AI
+
+No cloud costs required initially.
+
+---
+
+# VS Code + WSL Best Practice
+
+Recommended architecture:
+
+```text
+Windows
+│
+├── VS Code
+│   └── Remote WSL Extension
+│
+└── Ubuntu (WSL)
+    ├── Python
+    ├── Ollama
+    ├── Git
+    ├── Docker
+    └── AI Projects
+```
+
+Open projects from WSL:
+
+```bash
+cd ~/project-folder
+code .
+```
+
+This launches VS Code connected directly to WSL.
+
+Advantages:
+
+- Linux tools
+- Linux Python
+- Linux Docker
+- Windows UI
+- Full VS Code extension support
+
+---
+
+# AI Coding Assistants
+
+## Cursor
+
+### Pros
+
+- Excellent repository understanding
+- Strong multi-file editing
+- Agent mode
+- Good for learning unfamiliar codebases
+- Built on VS Code
+
+### Cons
+
+- Can generate incorrect code
+- Can over-engineer solutions
+- Easy to become dependent on it
+- Token/usage limits
+- May not be allowed in some enterprises
+- Agent mode can make unexpected changes
+
+---
+
+# Enterprise Reality
+
+Many organizations allow:
+
+✅ VS Code
+
+✅ GitHub Copilot
+
+✅ IntelliJ IDEA
+
+✅ Visual Studio
+
+✅ Git
+
+But may restrict:
+
+❌ Cursor
+
+❌ Windsurf
+
+❌ Cline
+
+❌ Roo Code
+
+because source code may leave the organization.
+
+---
+
+# Recommended Enterprise-Friendly Stack
+
+```text
+VS Code
+ ↓
+GitHub Copilot
+ ↓
+Python
+ ↓
+Ollama
+ ↓
+LangChain
+ ↓
+ChromaDB
+ ↓
+Docker
+ ↓
+Git
+```
+
+Reason:
+
+These tools are common across most organizations and skills transfer easily.
+
+---
+
+# Cursor Alternatives
+
+## GitHub Copilot
+
+Best enterprise option.
+
+Pros:
+
+- Widely adopted
+- Strong VS Code integration
+- Enterprise support
+- Good for DevOps and AI development
+
+---
+
+## Continue.dev
+
+Best free/local option.
+
+Architecture:
+
+```text
+VS Code
+ ↓
+Continue
+ ↓
+Ollama
+ ↓
+Local Model
+```
+
+Pros:
+
+- Open source
+- Local-first
+- Works with Ollama
+- No API costs
+
+---
+
+## Cline / Roo Code
+
+Best for agent-style coding workflows.
+
+Useful later when building:
+
+- LangGraph agents
+- Research agents
+- Autonomous workflows
+
+---
+
+# Ollama Notes
+
+## View Installed Models
+
+```bash
+ollama list
+```
+
+Example:
+
+```text
+NAME
+phi3
+qwen2.5
+llama3.2
+```
+
+---
+
+## Run a Model
+
+```bash
+ollama run phi3
+```
+
+or
+
+```bash
+ollama run qwen2.5
+```
+
+Ollama loads the selected model into memory.
+
+---
+
+## Switch Models
+
+Simply run another model:
+
+```bash
+ollama run qwen2.5
+```
+
+Ollama automatically loads the requested model.
+
+No reinstallation required.
+
+---
+
+## Exit Model Chat
+
+```bash
+Ctrl + D
+```
+
+or
+
+```text
+/bye
+```
+
+---
+
+## Check Running Models
+
+```bash
+ollama ps
+```
+
+Shows models currently loaded in memory.
+
+---
+
+## Delete a Model
+
+```bash
+ollama rm phi3
+```
+
+or
+
+```bash
+ollama rm qwen2.5
+```
+
+Delete specific versions:
+
+```bash
+ollama rm qwen2.5:3b
+```
+
+---
+
+## Model Lifecycle
+
+```text
+Install Ollama
+      ↓
+Pull Model
+      ↓
+Run Model
+      ↓
+Chat With Model
+      ↓
+Test Model
+      ↓
+Delete Model (optional)
+```
+
+---
+
+# Learning Progress
+
+## Stage 1: Local LLM Foundations
+
+Completed:
+
+- [x] Installed Ollama
+- [x] Pulled a model
+- [x] Ran a model
+- [x] Interacted with model
+- [x] Deleted a model
+- [x] Verified local inference works
+
+---
+
+## Stage 2: LangChain Fundamentals
+
+Next Tasks:
+
+- [ ] Install LangChain
+- [ ] Install langchain-ollama
+- [ ] Connect Python to Ollama
+- [ ] Send prompts from Python
+- [ ] Learn Prompt Templates
+
+---
+
+## Stage 3: RAG
+
+Upcoming Topics:
+
+- [ ] Embeddings
+- [ ] Vector Databases
+- [ ] ChromaDB
+- [ ] Document Chunking
+- [ ] Retrieval
+- [ ] PDF Chatbot
+
+---
+
+## Stage 4: Agents
+
+Future Topics:
+
+- [ ] LangGraph
+- [ ] Tool Calling
+- [ ] Memory
+- [ ] Planning
+- [ ] Multi-Agent Systems
+
+---
+
+# Immediate Next Goal
+
+Create first Python application using:
+
+```text
+Python
+ ↓
+LangChain
+ ↓
+Ollama
+ ↓
+Local LLM
+```
+
+Example target:
+
+```text
+Ask Question
+ ↓
+Ollama Model
+ ↓
+Receive Response
+```
+
+This is the transition from:
+
+```text
+Using AI
+```
+
+to:
+
+```text
+Building AI Applications
+```
+
+---
+
+# Career-Oriented Learning Path
+
+```text
+Ollama
+ ↓
+LangChain
+ ↓
+Prompt Engineering
+ ↓
+Embeddings
+ ↓
+ChromaDB
+ ↓
+RAG
+ ↓
+PDF Chatbot
+ ↓
+LangGraph
+ ↓
+Agents
+ ↓
+Multi-Agent Systems
+```
+
+Focus on mastering RAG before moving into Agentic AI.
+
+Most production AI applications today are RAG-based systems rather than fully autonomous agents.
+
+---
+
+# Key Takeaway
+
+LangChain teaches:
+
+```text
+How to connect an LLM to the world.
+```
+
+LangGraph teaches:
+
+```text
+How to make that connected LLM think and act through a workflow.
+```
+
+Ollama teaches:
+
+```text
+How to run LLMs locally.
+```
+
+RAG teaches:
+
+```text
+How to make LLMs use your data.
+```
+
+Together, they form the foundation of modern AI application development.
 ```
